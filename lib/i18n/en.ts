@@ -1,85 +1,142 @@
-export type FeatureIcon = 'tree' | 'chart' | 'diff' | 'send' | 'record' | 'shield';
+export type FeatureIcon = 'capture' | 'annotate' | 'crop' | 'ocr' | 'sync' | 'settings';
 
-type FeatureItem = { icon: FeatureIcon; title: string; desc: string; slug: string };
+type FeatureItem = { icon: FeatureIcon; title: string; desc: string };
 
 const featureItemsEn: FeatureItem[] = [
   {
-    icon: 'tree',
-    title: 'Auto-aggregating topic tree',
-    desc: 'Subscribe with # or + wildcards and watch the tree build itself, with live values on every node.',
-    slug: 'topic-tree',
+    icon: 'capture',
+    title: 'Flexible capture',
+    desc: 'Region (⌘⇧1), window (⌘⇧2) and full-screen (⌘⇧0) capture with global shortcuts.',
   },
   {
-    icon: 'chart',
-    title: 'Real-time charts',
-    desc: 'Numeric payloads become per-key small multiples with now / min / max / avg stats.',
-    slug: 'charts',
+    icon: 'annotate',
+    title: 'Annotation editor',
+    desc: 'Arrow, rectangle, ellipse, text, blur, mosaic, number badge and freehand pen — with an eraser and undo/redo.',
   },
   {
-    icon: 'diff',
-    title: 'Formats & diff highlighting',
-    desc: 'View any payload as Plain, JSON, Hex or Base64 — changed values are highlighted as they arrive.',
-    slug: 'messages',
+    icon: 'crop',
+    title: 'Crop',
+    desc: 'Drag to crop the image; the window resizes to the new aspect ratio.',
   },
   {
-    icon: 'send',
-    title: 'Publish panel',
-    desc: 'QoS, retained flag, and full MQTT 5.0 properties including user properties and content type.',
-    slug: 'publish',
+    icon: 'ocr',
+    title: 'Text extraction (OCR)',
+    desc: 'Recognize text in the image and copy it straight to the clipboard.',
   },
   {
-    icon: 'record',
-    title: 'Per-topic recording',
-    desc: 'Record selected topics to a local SQLite file and inspect the history later.',
-    slug: 'recording',
+    icon: 'sync',
+    title: 'Save-location sync',
+    desc: 'Automatically follows the macOS system screenshot save location.',
   },
   {
-    icon: 'shield',
-    title: 'Connection profiles',
-    desc: 'TCP, TLS and WebSocket over MQTT 3.1.1 and 5.0, saved as one-click connection profiles.',
-    slug: 'connection-profiles',
+    icon: 'settings',
+    title: 'Customizable',
+    desc: 'Change capture shortcuts, save folder and filename prefix in Settings.',
+  },
+];
+
+const shotsEn = [
+  {
+    alt: 'SnapScreen Home window with capture buttons and a recent captures gallery',
+    caption: 'Home window — capture buttons and the recent captures gallery.',
+  },
+  {
+    alt: 'SnapScreen annotation editor with the tool rail and inspector panel',
+    caption: 'Annotation editor — tool rail, canvas, and the color / line-width inspector.',
+  },
+  {
+    alt: 'SnapScreen settings window showing the shortcuts pane',
+    caption: 'Settings — customize shortcuts, save folder and history.',
+  },
+];
+
+const shortcutGroupsEn = [
+  {
+    name: 'Capture',
+    items: [
+      { action: 'Region capture', keys: '⌘⇧1' },
+      { action: 'Window capture', keys: '⌘⇧2' },
+      { action: 'Full-screen capture', keys: '⌘⇧0' },
+    ],
+  },
+  {
+    name: 'Tools',
+    items: [
+      { action: 'Arrow', keys: 'A' },
+      { action: 'Rectangle', keys: 'R' },
+      { action: 'Ellipse', keys: 'O' },
+      { action: 'Text', keys: 'T' },
+      { action: 'Blur', keys: 'G' },
+      { action: 'Mosaic', keys: 'B' },
+      { action: 'Number badge', keys: 'N' },
+      { action: 'Pen', keys: 'P' },
+      { action: 'Eraser', keys: 'X' },
+      { action: 'Crop', keys: 'C' },
+      { action: 'Extract text', keys: 'E' },
+    ],
+  },
+  {
+    name: 'Edit',
+    items: [
+      { action: 'Undo', keys: '⌘Z' },
+      { action: 'Redo', keys: '⇧⌘Z' },
+      { action: 'Copy to clipboard', keys: '⌘C' },
+      { action: 'Save to file', keys: '⌘S' },
+    ],
   },
 ];
 
 export const en = {
-  nav: { features: 'Features', docs: 'Docs', install: 'Install', faq: 'FAQ' },
+  nav: { features: 'Features', screenshots: 'Screenshots', shortcuts: 'Shortcuts', install: 'Install' },
   hero: {
-    badge: 'Open source · macOS & Windows',
-    title1: 'Your MQTT traffic,',
-    title2: 'beautifully visible',
-    lead: 'mqtt-insight is an open-source MQTT desktop client for IoT and embedded debugging — live topic tree, real-time charts, MQTT 5.0 and recording, on macOS and Windows.',
+    badge: 'Open source · macOS',
+    title1: 'Capture, annotate,',
+    title2: 'and share in seconds',
+    lead: 'SnapScreen is a free, open-source screenshot capture & annotation tool for macOS — region, window and full-screen capture with a full annotation editor, crop, and OCR.',
     download: 'Download',
     github: 'GitHub',
-    pills: ['Topic tree', 'Real-time charts', 'MQTT 5.0', 'Recording', 'TLS / WebSocket', 'Dark theme'],
-    mockTitle: 'mqtt-insight — broker.local:1883',
+    pills: ['Region / window / full-screen', 'Annotation editor', 'Crop', 'OCR', 'Save-location sync', 'Dark theme'],
+    shotAlt: 'SnapScreen Home window with capture buttons and a recent captures gallery',
   },
   features: {
     eyebrow: 'Features',
-    title: 'Everything you need to debug MQTT',
-    lead: 'Connect to a broker and see what your devices are really saying.',
-    more: 'Learn more',
+    title: 'Everything you need to capture and annotate',
+    lead: 'Capture anything on screen, mark it up, and get it to the clipboard in seconds.',
     items: featureItemsEn,
+  },
+  screenshots: {
+    eyebrow: 'Screenshots',
+    title: 'A closer look',
+    lead: 'Every screenshot below was captured with SnapScreen itself.',
+    shots: shotsEn,
+  },
+  shortcuts: {
+    eyebrow: 'Shortcuts',
+    title: 'Keyboard shortcuts',
+    lead: 'Capture shortcuts can be changed in the Settings window.',
+    colAction: 'Action',
+    colKey: 'Shortcut',
+    groups: shortcutGroupsEn,
   },
   install: {
     eyebrow: 'Install',
-    title: 'Up and running in a minute',
-    macTitle: 'macOS',
-    macBody: 'Universal build for Apple Silicon & Intel. Unzip and move mqtt-insight.app to Applications.',
-    macNote: 'The app is not code-signed yet — on first launch use right-click → Open, or run:',
-    macCmd: 'xattr -cr /Applications/mqtt-insight.app',
-    winTitle: 'Windows',
-    winBody: 'Run the installer, or use the portable zip if you prefer no installation.',
-    winNote: 'If SmartScreen warns, choose "More info" → "Run anyway".',
+    title: 'Get started in a minute',
+    lead: 'Requires macOS 14 (Sonoma) or later.',
+    step1Title: '1. Download',
+    step1Body: 'Download the latest zip from GitHub Releases, unzip it, and move SnapScreen.app into your Applications folder.',
+    step2Title: '2. Remove quarantine',
+    step2Body: 'This is an unsigned build, so remove the quarantine attribute before the first launch:',
+    step2Cmd: 'xattr -cr /Applications/SnapScreen.app',
+    step3Title: '3. Grant Screen Recording permission',
+    step3Body: 'Screen Recording permission is required the first time you capture:',
+    step3Steps: [
+      'Open System Settings > Privacy & Security > Screen & System Audio Recording.',
+      'Turn on SnapScreen in the list.',
+      'Restart SnapScreen.',
+    ],
     button: 'Download from GitHub Releases',
   },
-  faq: { eyebrow: 'FAQ', title: 'Frequently asked questions' },
-  cta: {
-    title: 'See what your devices are really saying',
-    lead: 'Download mqtt-insight and connect to your broker in a minute.',
-    button: 'Download',
-  },
-  footer: { docs: 'Docs', github: 'GitHub', issues: 'Issues', license: 'MIT License' },
-  docs: { title: 'Documentation', toc: 'Contents' },
+  footer: { github: 'GitHub', issues: 'Issues', license: 'MIT License' },
 };
 
 export type Dict = typeof en;
