@@ -1,9 +1,8 @@
 import { Icon } from '@/lib/icons';
 import { siteConfig } from '@/lib/site-config';
-import { AppMock } from './app-mock';
 import type { Dict } from '@/lib/i18n/types';
 
-export function Hero({ t, lang }: { t: Dict; lang: 'en' | 'ko' }) {
+export function Hero({ t }: { t: Dict; lang: 'en' | 'ko' }) {
   return (
     <section className="mi-hero">
       <div className="mi-container">
@@ -31,7 +30,9 @@ export function Hero({ t, lang }: { t: Dict; lang: 'en' | 'ko' }) {
             </span>
           ))}
         </div>
-        <AppMock lang={lang} title={t.hero.mockTitle} />
+        <div className="mi-hero-shot">
+          <img src="/screenshots/home-window.png" alt={t.hero.shotAlt} width={1200} height={800} />
+        </div>
       </div>
     </section>
   );

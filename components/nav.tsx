@@ -7,19 +7,18 @@ import type { Dict } from '@/lib/i18n/types';
 
 export function Nav({ t, lang }: { t: Dict; lang: 'en' | 'ko' }) {
   const home = lang === 'ko' ? '/ko/' : '/';
-  const docs = lang === 'ko' ? '/ko/docs/' : '/docs/';
   return (
     <header className="mi-nav">
       <div className="mi-container mi-nav-inner">
         <Link href={home} className="mi-logo">
           <Icon name="logo" size={20} />
-          mqtt-insight
+          SnapScreen
         </Link>
         <nav className="mi-nav-links">
           <a href={`${home}#features`}>{t.nav.features}</a>
-          <Link href={docs}>{t.nav.docs}</Link>
+          <a href={`${home}#screenshots`}>{t.nav.screenshots}</a>
+          <a href={`${home}#shortcuts`}>{t.nav.shortcuts}</a>
           <a href={`${home}#install`}>{t.nav.install}</a>
-          <a href={`${home}#faq`}>{t.nav.faq}</a>
         </nav>
         <div className="mi-nav-actions">
           <a

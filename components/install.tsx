@@ -9,18 +9,26 @@ export function Install({ t }: { t: Dict }) {
         <div className="mi-section-head">
           <div className="mi-eyebrow">{t.install.eyebrow}</div>
           <h2 className="mi-h2">{t.install.title}</h2>
+          <p className="mi-lead">{t.install.lead}</p>
         </div>
-        <div className="mi-install-grid">
+        <div className="mi-install-steps">
           <div className="mi-install-card">
-            <h3>{t.install.macTitle}</h3>
-            <p>{t.install.macBody}</p>
-            <p>{t.install.macNote}</p>
-            <code className="mi-code">{t.install.macCmd}</code>
+            <h3>{t.install.step1Title}</h3>
+            <p>{t.install.step1Body}</p>
           </div>
           <div className="mi-install-card">
-            <h3>{t.install.winTitle}</h3>
-            <p>{t.install.winBody}</p>
-            <p>{t.install.winNote}</p>
+            <h3>{t.install.step2Title}</h3>
+            <p>{t.install.step2Body}</p>
+            <code className="mi-code">{t.install.step2Cmd}</code>
+          </div>
+          <div className="mi-install-card">
+            <h3>{t.install.step3Title}</h3>
+            <p>{t.install.step3Body}</p>
+            <ol className="mi-install-list">
+              {t.install.step3Steps.map((s) => (
+                <li key={s}>{s}</li>
+              ))}
+            </ol>
           </div>
         </div>
         <div className="mi-install-cta">

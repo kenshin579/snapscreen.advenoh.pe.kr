@@ -1,15 +1,12 @@
-import Link from 'next/link';
 import { siteConfig } from '@/lib/site-config';
 import type { Dict } from '@/lib/i18n/types';
 
-export function Footer({ t, lang }: { t: Dict; lang: 'en' | 'ko' }) {
-  const docs = lang === 'ko' ? '/ko/docs/' : '/docs/';
+export function Footer({ t }: { t: Dict; lang: 'en' | 'ko' }) {
   return (
     <footer className="mi-footer">
       <div className="mi-container mi-footer-inner">
-        <span>© {new Date().getFullYear()} advenoh · mqtt-insight</span>
+        <span>© {new Date().getFullYear()} advenoh · SnapScreen</span>
         <nav className="mi-footer-links">
-          <Link href={docs}>{t.footer.docs}</Link>
           <a href={siteConfig.github} target="_blank" rel="noreferrer">
             {t.footer.github}
           </a>

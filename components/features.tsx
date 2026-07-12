@@ -1,8 +1,7 @@
 import { Icon } from '@/lib/icons';
 import type { Dict } from '@/lib/i18n/types';
 
-export function Features({ t, lang }: { t: Dict; lang: 'en' | 'ko' }) {
-  const docsBase = lang === 'ko' ? '/ko/docs/' : '/docs/';
+export function Features({ t }: { t: Dict }) {
   return (
     <section className="mi-section alt" id="features">
       <div className="mi-container">
@@ -13,17 +12,13 @@ export function Features({ t, lang }: { t: Dict; lang: 'en' | 'ko' }) {
         </div>
         <div className="mi-grid">
           {t.features.items.map((item) => (
-            <a key={item.slug} className="mi-card" href={`${docsBase}#${item.slug}`}>
+            <div key={item.title} className="mi-card">
               <span className="mi-card-icon">
                 <Icon name={item.icon} size={18} />
               </span>
               <h3>{item.title}</h3>
               <p>{item.desc}</p>
-              <span className="mi-card-more">
-                {t.features.more}
-                <Icon name="arrow" size={13} />
-              </span>
-            </a>
+            </div>
           ))}
         </div>
       </div>
