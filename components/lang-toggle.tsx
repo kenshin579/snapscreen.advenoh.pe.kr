@@ -11,13 +11,13 @@ export function LangToggle() {
     const rest = isKo ? pathname.replace(/^\/ko/, '') || '/' : pathname;
     const path = to === 'ko' ? `/ko${rest === '/' ? '/' : rest}` : rest;
     if (typeof window !== 'undefined') {
-      localStorage.setItem('mi-lang', to);
+      localStorage.setItem('ss-lang', to);
     }
     router.push(path);
   }
 
   return (
-    <div className="mi-pill-toggle">
+    <div className="ss-pill-toggle">
       <button className={!isKo ? 'active' : ''} onClick={() => go('en')}>
         EN
       </button>

@@ -8,21 +8,21 @@ import type { Dict } from '@/lib/i18n/types';
 export function Nav({ t, lang }: { t: Dict; lang: 'en' | 'ko' }) {
   const home = lang === 'ko' ? '/ko/' : '/';
   return (
-    <header className="mi-nav">
-      <div className="mi-container mi-nav-inner">
-        <Link href={home} className="mi-logo">
+    <header className="ss-nav">
+      <div className="ss-container ss-nav-inner">
+        <Link href={home} className="ss-logo">
           <Icon name="logo" size={20} />
           SnapScreen
         </Link>
-        <nav className="mi-nav-links">
+        <nav className="ss-nav-links">
           <a href={`${home}#features`}>{t.nav.features}</a>
           <a href={`${home}#screenshots`}>{t.nav.screenshots}</a>
           <a href={`${home}#shortcuts`}>{t.nav.shortcuts}</a>
           <a href={`${home}#install`}>{t.nav.install}</a>
         </nav>
-        <div className="mi-nav-actions">
+        <div className="ss-nav-actions">
           <a
-            className="mi-icon-btn"
+            className="ss-icon-btn"
             href={siteConfig.github}
             target="_blank"
             rel="noreferrer"

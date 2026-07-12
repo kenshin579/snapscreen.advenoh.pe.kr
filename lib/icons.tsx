@@ -5,7 +5,6 @@ type IconName =
   | 'moon'
   | 'chev'
   | 'download'
-  | 'arrow'
   | 'capture'
   | 'annotate'
   | 'crop'
@@ -16,7 +15,7 @@ type IconName =
 const paths: Record<IconName, React.ReactNode> = {
   logo: (
     <>
-      <rect x="2" y="2" width="20" height="20" rx="5" fill="url(#mi-logo-grad)" stroke="none" />
+      <rect x="2" y="2" width="20" height="20" rx="5" fill="url(#ss-logo-grad)" stroke="none" />
       <path d="M7 9V7.5A1.5 1.5 0 0 1 8.5 6H10M14 6h1.5A1.5 1.5 0 0 1 17 7.5V9M17 15v1.5a1.5 1.5 0 0 1-1.5 1.5H14M10 18H8.5A1.5 1.5 0 0 1 7 16.5V15" stroke="#fff" strokeWidth="1.6" fill="none" />
     </>
   ),
@@ -32,7 +31,6 @@ const paths: Record<IconName, React.ReactNode> = {
   moon: <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />,
   chev: <path d="m6 9 6 6 6-6" />,
   download: <path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16" />,
-  arrow: <path d="M5 12h14m0 0-6-6m6 6-6 6" />,
   capture: (
     <path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M9 12h6M12 9v6" />
   ),
@@ -63,7 +61,7 @@ export function Icon({ name, size = 16 }: { name: IconName; size?: number }) {
     >
       {name === 'logo' && (
         <defs>
-          <linearGradient id="mi-logo-grad" x1="0" y1="0" x2="1" y2="1">
+          <linearGradient id="ss-logo-grad" x1="0" y1="0" x2="1" y2="1">
             <stop offset="0" stopColor="#6a5cff" />
             <stop offset="1" stopColor="#a638ff" />
           </linearGradient>

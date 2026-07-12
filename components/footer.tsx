@@ -3,10 +3,10 @@ import type { Dict } from '@/lib/i18n/types';
 
 export function Footer({ t }: { t: Dict; lang: 'en' | 'ko' }) {
   return (
-    <footer className="mi-footer">
-      <div className="mi-container mi-footer-inner">
+    <footer className="ss-footer">
+      <div className="ss-container ss-footer-inner">
         <span>© {new Date().getFullYear()} advenoh · SnapScreen</span>
-        <nav className="mi-footer-links">
+        <nav className="ss-footer-links">
           <a href={siteConfig.github} target="_blank" rel="noreferrer">
             {t.footer.github}
           </a>

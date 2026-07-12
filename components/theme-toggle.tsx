@@ -11,13 +11,13 @@ export function ThemeToggle() {
   useEffect(() => setMounted(true), []);
 
   if (!mounted) {
-    return <button className="mi-icon-btn" aria-label="theme" />;
+    return <button className="ss-icon-btn" aria-label="theme" />;
   }
 
   const isDark = resolvedTheme === 'dark';
   return (
     <button
-      className="mi-icon-btn"
+      className="ss-icon-btn"
       title="theme"
       aria-label="Toggle theme"
       onClick={() => setTheme(isDark ? 'light' : 'dark')}
