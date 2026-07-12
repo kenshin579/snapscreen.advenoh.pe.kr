@@ -31,7 +31,7 @@ export function Hero({ t }: { t: Dict; lang: 'en' | 'ko' }) {
           ))}
         </div>
         <div className="ss-hero-shot">
-          <img src="/screenshots/home-window.png" alt={t.hero.shotAlt} width={1200} height={800} />
+          <img src="/screenshots/home-window.png" alt={t.hero.shotAlt} width={1104} height={992} />
         </div>
       </div>
     </section>

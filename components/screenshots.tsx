@@ -1,9 +1,9 @@
 import type { Dict } from '@/lib/i18n/types';
 
 const SRCS = [
-  '/screenshots/home-window.png',
-  '/screenshots/annotation-editor.png',
-  '/screenshots/settings.png',
+  { src: '/screenshots/home-window.png', width: 1104, height: 992 },
+  { src: '/screenshots/annotation-editor.png', width: 1852, height: 1430 },
+  { src: '/screenshots/settings.png', width: 1464, height: 1140 },
 ];
 
 export function Screenshots({ t }: { t: Dict }) {
@@ -17,8 +17,8 @@ export function Screenshots({ t }: { t: Dict }) {
         </div>
         <div className="ss-shots">
           {t.screenshots.shots.map((shot, i) => (
-            <figure key={SRCS[i]} className="ss-shot">
-              <img src={SRCS[i]} alt={shot.alt} width={1200} height={800} />
+            <figure key={SRCS[i].src} className="ss-shot">
+              <img src={SRCS[i].src} alt={shot.alt} width={SRCS[i].width} height={SRCS[i].height} />
               <figcaption>{shot.caption}</figcaption>
             </figure>
           ))}
