@@ -10,7 +10,7 @@ export const ko: Dict = {
     download: '다운로드',
     github: 'GitHub',
     pills: ['영역/윈도우/전체 캡처', '주석 편집기', '크롭', 'OCR', '저장 위치 동기화', '다크 테마'],
-    shotAlt: '캡처 버튼과 최근 캡처 갤러리가 있는 SnapScreen 홈 창',
+    shotAlt: '도구 레일과 인스펙터 패널이 있는 SnapScreen 주석 편집기',
   },
   features: {
     eyebrow: '기능',
