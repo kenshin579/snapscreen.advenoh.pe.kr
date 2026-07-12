@@ -96,7 +96,7 @@ export const en = {
     download: 'Download',
     github: 'GitHub',
     pills: ['Region / window / full-screen', 'Annotation editor', 'Crop', 'OCR', 'Save-location sync', 'Dark theme'],
-    shotAlt: 'SnapScreen Home window with capture buttons and a recent captures gallery',
+    shotAlt: 'SnapScreen annotation editor with a tool rail and inspector panel',
   },
   features: {
     eyebrow: 'Features',
