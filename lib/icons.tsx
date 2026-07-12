@@ -6,18 +6,18 @@ type IconName =
   | 'chev'
   | 'download'
   | 'arrow'
-  | 'tree'
-  | 'chart'
-  | 'diff'
-  | 'send'
-  | 'record'
-  | 'shield';
+  | 'capture'
+  | 'annotate'
+  | 'crop'
+  | 'ocr'
+  | 'sync'
+  | 'settings';
 
 const paths: Record<IconName, React.ReactNode> = {
   logo: (
     <>
       <rect x="2" y="2" width="20" height="20" rx="5" fill="url(#mi-logo-grad)" stroke="none" />
-      <path d="M6 15.5 9.5 10l3 4 2.5-5 3 6.5" stroke="#fff" strokeWidth="1.8" fill="none" />
+      <path d="M7 9V7.5A1.5 1.5 0 0 1 8.5 6H10M14 6h1.5A1.5 1.5 0 0 1 17 7.5V9M17 15v1.5a1.5 1.5 0 0 1-1.5 1.5H14M10 18H8.5A1.5 1.5 0 0 1 7 16.5V15" stroke="#fff" strokeWidth="1.6" fill="none" />
     </>
   ),
   github: (
@@ -33,12 +33,19 @@ const paths: Record<IconName, React.ReactNode> = {
   chev: <path d="m6 9 6 6 6-6" />,
   download: <path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16" />,
   arrow: <path d="M5 12h14m0 0-6-6m6 6-6 6" />,
-  tree: <path d="M6 3v18M6 8h7a3 3 0 0 1 3 3v0M6 15h9a3 3 0 0 1 3 3v0" />,
-  chart: <path d="M3 21h18M5 17l4-6 3 3 4-8 3 5" />,
-  diff: <path d="M9 7h11M9 12h11M9 17h11M4 7h.01M4 12h.01M4 17h.01" />,
-  send: <path d="m3 11 18-8-8 18-2.5-7.5L3 11Z" />,
-  record: <circle cx="12" cy="12" r="6" fill="currentColor" stroke="none" />,
-  shield: <path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z" />,
+  capture: (
+    <path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M9 12h6M12 9v6" />
+  ),
+  annotate: <path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5Z" />,
+  crop: <path d="M6 2v14a2 2 0 0 0 2 2h14M2 6h14a2 2 0 0 1 2 2v14" />,
+  ocr: <path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M8 8h8M8 12h6M8 16h4" />,
+  sync: <path d="M21 3v6h-6M3 21v-6h6M3.5 9a9 9 0 0 1 14.9-3.4L21 9M20.5 15a9 9 0 0 1-14.9 3.4L3 15" />,
+  settings: (
+    <>
+      <circle cx="12" cy="12" r="3" />
+      <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z" />
+    </>
+  ),
 };
 
 export function Icon({ name, size = 16 }: { name: IconName; size?: number }) {
@@ -57,8 +64,8 @@ export function Icon({ name, size = 16 }: { name: IconName; size?: number }) {
       {name === 'logo' && (
         <defs>
           <linearGradient id="mi-logo-grad" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stopColor="#4f8cff" />
-            <stop offset="1" stopColor="#9f6bff" />
+            <stop offset="0" stopColor="#6a5cff" />
+            <stop offset="1" stopColor="#a638ff" />
           </linearGradient>
         </defs>
       )}
