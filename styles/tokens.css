@@ -1,0 +1,38 @@
+:root {
+  /* light theme */
+  --ss-bg: #ffffff;
+  --ss-bg-alt: #f6f8fc;
+  --ss-text: #1a2233;
+  --ss-text-dim: #66708a;
+  --ss-border: #e5e9f0;
+  --ss-card: #ffffff;
+  --ss-code-bg: #f1f4f9;
+
+  /* brand (테마 무관) */
+  --ss-accent: #6a5cff;
+  --ss-accent-2: #a638ff;
+  --ss-grad: linear-gradient(90deg, #6a5cff, #a638ff);
+  --ss-hero-bg: linear-gradient(180deg, #0e1524 0%, #182338 100%);
+  --ss-hero-bg-rev: linear-gradient(180deg, #182338 0%, #0e1524 100%);
+  --ss-dark-surface: #0e1524;
+  --ss-hero-text: #ffffff;
+  --ss-hero-dim: #8a96ad;
+  --ss-hero-border: rgba(255, 255, 255, 0.14);
+  --ss-hero-glass: rgba(255, 255, 255, 0.07);
+
+  --ss-radius: 10px;
+  --ss-radius-lg: 14px;
+  --ss-font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+  --ss-shadow: 0 8px 30px rgba(20, 40, 90, 0.08);
+}
+
+[data-theme='dark'] {
+  --ss-bg: #0c1017;
+  --ss-bg-alt: #11161f;
+  --ss-text: #dde3ee;
+  --ss-text-dim: #8b94a7;
+  --ss-border: #1d2430;
+  --ss-card: #11161f;
+  --ss-code-bg: #171e2a;
+  --ss-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
