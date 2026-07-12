@@ -11,12 +11,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ko: `${siteConfig.url}/ko/`,
     },
   };
-  const docsAlternates = {
-    languages: {
-      en: `${siteConfig.url}/docs/`,
-      ko: `${siteConfig.url}/ko/docs/`,
-    },
-  };
   return [
     {
       url: `${siteConfig.url}/`,
@@ -31,20 +25,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.9,
       alternates: landingAlternates,
-    },
-    {
-      url: `${siteConfig.url}/docs/`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-      alternates: docsAlternates,
-    },
-    {
-      url: `${siteConfig.url}/ko/docs/`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-      alternates: docsAlternates,
     },
   ];
 }

@@ -12,7 +12,7 @@ const pretendard = localFont({
   weight: '45 920',
 });
 
-const titleEn = `${siteConfig.name} — MQTT desktop client for IoT debugging`;
+const titleEn = `${siteConfig.name} — Screenshot capture & annotation for macOS`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -61,8 +61,8 @@ const jsonLdSoftware = {
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
   name: siteConfig.name,
-  applicationCategory: 'DeveloperApplication',
-  operatingSystem: 'macOS, Windows',
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'macOS',
   url: siteConfig.url,
   description: siteConfig.description,
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },

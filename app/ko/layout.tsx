@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { ko } from '@/lib/i18n/ko';
 import { siteConfig } from '@/lib/site-config';
 
-const titleKo = `${siteConfig.name} — IoT 디버깅용 MQTT 데스크톱 클라이언트`;
+const titleKo = `${siteConfig.name} — macOS용 스크린샷 캡처·주석 도구`;
 
 export const metadata: Metadata = {
   title: { absolute: titleKo },

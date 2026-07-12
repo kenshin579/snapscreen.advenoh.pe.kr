@@ -4,7 +4,7 @@ import { Landing } from '@/components/landing';
 import { AutoLangRedirect } from '@/components/auto-lang-redirect';
 import { siteConfig } from '@/lib/site-config';
 
-const title = `${siteConfig.name} — MQTT desktop client for IoT debugging`;
+const title = `${siteConfig.name} — Screenshot capture & annotation for macOS`;
 
 export const metadata: Metadata = {
   title,
