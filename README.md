@@ -37,7 +37,6 @@ Netlify builds `main` with `npm run build` and publishes `out/` (see `netlify.to
 ## Related
 
 - App repository: [kenshin579/snapscreen](https://github.com/kenshin579/snapscreen)
-- Design spec & implementation plan: `docs/superpowers/`
 
 ## License
 
